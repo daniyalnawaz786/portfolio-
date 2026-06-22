@@ -10,7 +10,7 @@ export const siteConfig = {
   description:
     "AI & Data Solutions Engineer building machine learning models, analytics dashboards, recommendation systems and business intelligence tools that help companies make smarter, data-driven decisions.",
   url: "https://daniyalnawaz.dev",
-  email: "nawazdaniyal97@gmail.com",
+  email: "daniyal.aistudio@gmail.com",
   location: "Available Worldwide · Remote",
   // Contact form delivery (Web3Forms). Get a free access key at https://web3forms.com
   // (enter your email, copy the key here). It is safe to keep public.
@@ -20,7 +20,7 @@ export const siteConfig = {
   social: {
     github: "https://github.com/daniyalnawaz",
     linkedin: "https://www.linkedin.com/in/daniyalnawaz",
-    email: "mailto:nawazdaniyal97@gmail.com",
+    email: "mailto:daniyal.aistudio@gmail.com",
   },
 } as const;
 
