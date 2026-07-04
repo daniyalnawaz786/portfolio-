@@ -109,12 +109,12 @@ export function Contact() {
               Contact
             </span>
             <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-              Let&apos;s turn your data into{" "}
-              <span className="text-gradient">actionable insights</span>
+              Let&apos;s build something{" "}
+              <span className="text-gradient">intelligent</span> together
             </h2>
             <p className="mt-5 text-base leading-relaxed text-slate-600 dark:text-slate-400">
-              Ready to turn your data into actionable insights? Let&apos;s
-              discuss your project. Tell me what you&apos;re working on and
+              Have an AI or machine learning project in mind — or a role
+              you&apos;re hiring for? Tell me what you&apos;re working on and
               I&apos;ll get back to you within 24 hours.
             </p>
 

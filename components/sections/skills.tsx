@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Section, SectionHeading } from "@/components/ui/section";
-import { skills } from "@/lib/content";
+import { skillGroups } from "@/lib/content";
 
 export function Skills() {
   return (
@@ -12,37 +12,52 @@ export function Skills() {
         title={
           <>
             Tools I use to{" "}
-            <span className="text-gradient">ship solutions</span>
+            <span className="text-gradient">build & ship AI</span>
           </>
         }
-        description="A modern, production-grade toolkit spanning data engineering, machine learning, visualization and deployment."
+        description="A production-grade toolkit spanning deep learning, computer vision, NLP, cloud infrastructure and automation."
       />
 
-      <motion.ul
+      <motion.div
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-60px" }}
         variants={{
           hidden: {},
-          show: { transition: { staggerChildren: 0.05 } },
+          show: { transition: { staggerChildren: 0.08 } },
         }}
-        className="mx-auto mt-12 flex max-w-3xl flex-wrap justify-center gap-3"
+        className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
       >
-        {skills.map((skill) => (
-          <motion.li
-            key={skill}
+        {skillGroups.map(({ title, icon: Icon, skills }) => (
+          <motion.div
+            key={title}
             variants={{
-              hidden: { opacity: 0, scale: 0.85, y: 12 },
-              show: { opacity: 1, scale: 1, y: 0 },
+              hidden: { opacity: 0, y: 20 },
+              show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
             }}
-            whileHover={{ y: -4, scale: 1.05 }}
-            transition={{ duration: 0.25 }}
-            className="cursor-default rounded-full glass px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-500/40 hover:text-brand-600 dark:text-slate-200 dark:hover:text-white"
+            className="glass group rounded-[1.75rem] p-6 transition-all hover:-translate-y-1 hover:border-brand-500/40 hover:shadow-glow-sm"
           >
-            {skill}
-          </motion.li>
+            <div className="flex items-center gap-3">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 transition-colors group-hover:bg-brand-500 group-hover:text-white dark:text-brand-300">
+                <Icon className="h-5 w-5" />
+              </span>
+              <h3 className="font-display text-base font-bold text-slate-900 dark:text-white">
+                {title}
+              </h3>
+            </div>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {skills.map((skill) => (
+                <li
+                  key={skill}
+                  className="rounded-full border border-slate-200 bg-white/60 px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
+                >
+                  {skill}
+                </li>
+              ))}
+            </ul>
+          </motion.div>
         ))}
-      </motion.ul>
+      </motion.div>
     </Section>
   );
 }

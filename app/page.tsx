@@ -4,10 +4,9 @@ import { ScrollProgress } from "@/components/ui/scroll-progress";
 import { PageLoader } from "@/components/ui/page-loader";
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
-import { Services } from "@/components/sections/services";
 import { Projects } from "@/components/sections/projects";
 import { Skills } from "@/components/sections/skills";
-import { WhyMe } from "@/components/sections/why-me";
+import { Experience } from "@/components/sections/experience";
 import { Contact } from "@/components/sections/contact";
 import { siteConfig } from "@/lib/site";
 
@@ -23,9 +22,10 @@ const jsonLd = {
   knowsAbout: [
     "Artificial Intelligence",
     "Machine Learning",
-    "Data Analytics",
-    "Business Intelligence",
-    "Data Science",
+    "Deep Learning",
+    "Computer Vision",
+    "Natural Language Processing",
+    "MLOps",
     "Python",
   ],
 };
@@ -43,10 +43,9 @@ export default function HomePage() {
       <main>
         <Hero />
         <About />
-        <Services />
         <Projects />
         <Skills />
-        <WhyMe />
+        <Experience />
         <Contact />
       </main>
       <Footer />

@@ -25,8 +25,8 @@ export function Footer() {
               </span>
             </a>
             <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              {siteConfig.role} helping businesses turn data into measurable
-              growth with machine learning, analytics and BI.
+              {siteConfig.role} building intelligent, production-ready systems
+              with deep learning, computer vision and NLP.
             </p>
           </div>
 

@@ -11,16 +11,16 @@ import { cn } from "@/lib/utils";
 
 export function Projects() {
   return (
-    <Section id="work">
+    <Section id="projects">
       <SectionHeading
         eyebrow="Featured Work"
         title={
           <>
-            Projects that delivered{" "}
-            <span className="text-gradient">real impact</span>
+            AI projects built{" "}
+            <span className="text-gradient">end to end</span>
           </>
         }
-        description="A closer look at two end-to-end solutions — from data pipelines and machine learning models to the dashboards that put insight in decision-makers' hands."
+        description="From transformer-based OCR and real-time detection to RAG-powered LLM assistants — each project covers the full journey: data, modeling, evaluation and deployment."
       />
 
       <div className="mt-14 space-y-10">
@@ -165,15 +165,17 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 <Github className="h-4 w-4" />
                 GitHub
               </ButtonLink>
-              <ButtonLink
-                href={project.demo}
-                target="_blank"
-                rel="noopener noreferrer"
-                variant="secondary"
-              >
-                <ExternalLink className="h-4 w-4" />
-                Live Demo
-              </ButtonLink>
+              {project.demo && (
+                <ButtonLink
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="secondary"
+                >
+                  <ExternalLink className="h-4 w-4" />
+                  Live Demo
+                </ButtonLink>
+              )}
             </div>
           </div>
         </div>
