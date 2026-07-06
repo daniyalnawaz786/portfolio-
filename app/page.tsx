@@ -18,7 +18,12 @@ const jsonLd = {
   description: siteConfig.description,
   url: siteConfig.url,
   email: siteConfig.email,
-  sameAs: [siteConfig.social.github, siteConfig.social.linkedin],
+  telephone: "+92 314 8907736",
+  sameAs: [
+    siteConfig.social.github,
+    siteConfig.social.linkedin,
+    siteConfig.social.instagram,
+  ],
   knowsAbout: [
     "Artificial Intelligence",
     "Machine Learning",

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { siteConfig } from "@/lib/site";
@@ -10,9 +10,15 @@ const inter = Inter({
   display: "swap",
 });
 
-const sora = Sora({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-display",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
   display: "swap",
 });
 
@@ -79,7 +85,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${inter.variable} ${sora.variable} font-sans antialiased`}
+        className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} font-sans antialiased`}
       >
         <ThemeProvider
           attribute="class"
@@ -87,6 +93,23 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          {/* Ambient site lighting — soft radial glows flowing behind every section */}
+          <div aria-hidden className="pointer-events-none fixed inset-0 -z-10">
+            <div
+              className="absolute -top-64 left-1/2 h-[44rem] w-[80rem] -translate-x-1/2 animate-drift"
+              style={{
+                background:
+                  "radial-gradient(ellipse 50% 50% at center, rgba(251,191,36,0.17) 0%, transparent 65%)",
+              }}
+            />
+            <div
+              className="absolute -bottom-72 left-1/2 h-[38rem] w-[64rem] -translate-x-1/2 animate-drift [animation-delay:-10s]"
+              style={{
+                background:
+                  "radial-gradient(ellipse 50% 50% at center, rgba(251,146,60,0.10) 0%, transparent 62%)",
+              }}
+            />
+          </div>
           {children}
         </ThemeProvider>
       </body>

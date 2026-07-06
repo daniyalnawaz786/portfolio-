@@ -35,7 +35,7 @@ export function Skills() {
               hidden: { opacity: 0, y: 20 },
               show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
             }}
-            className="glass group rounded-[1.75rem] p-6 transition-all hover:-translate-y-1 hover:border-brand-500/40 hover:shadow-glow-sm"
+            className="glass group rounded-xl p-6 transition-all hover:-translate-y-1 hover:border-brand-500/40 hover:shadow-glow-sm"
           >
             <div className="flex items-center gap-3">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 transition-colors group-hover:bg-brand-500 group-hover:text-white dark:text-brand-300">
@@ -49,7 +49,7 @@ export function Skills() {
               {skills.map((skill) => (
                 <li
                   key={skill}
-                  className="rounded-full border border-slate-200 bg-white/60 px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
+                  className="rounded-md border border-slate-200 bg-white/60 px-3 py-1 font-mono text-xs font-medium text-slate-700 dark:border-brand-300/15 dark:bg-brand-400/[0.06] dark:text-slate-300"
                 >
                   {skill}
                 </li>

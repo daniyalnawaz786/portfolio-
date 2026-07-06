@@ -1,9 +1,10 @@
-import { Github, Linkedin, Mail, ArrowUp } from "lucide-react";
+import { Github, Instagram, Linkedin, Mail, ArrowUp } from "lucide-react";
 import { navItems, siteConfig } from "@/lib/site";
 
 const socials = [
   { label: "GitHub", href: siteConfig.social.github, icon: Github },
   { label: "LinkedIn", href: siteConfig.social.linkedin, icon: Linkedin },
+  { label: "Instagram", href: siteConfig.social.instagram, icon: Instagram },
   { label: "Email", href: siteConfig.social.email, icon: Mail },
 ];
 

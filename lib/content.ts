@@ -59,37 +59,6 @@ export const projects: Project[] = [
     accent: "from-fuchsia-500 to-brand-500",
   },
   {
-    title: "Car Detection System using YOLO",
-    subtitle: "Computer Vision · Real-Time Inference",
-    overview:
-      "A real-time car detection pipeline for images and video streams built on pretrained YOLO models with transfer learning, packaged for reproducible deployment anywhere.",
-    features: [
-      "Real-time detection on images & video",
-      "Transfer learning on pretrained YOLO",
-      "Full inference pipeline with post-processing",
-      "Result visualization",
-      "Dockerized for reproducible deployment",
-    ],
-    tech: ["YOLO", "OpenCV", "Python", "Docker", "Transfer Learning"],
-    github: "https://github.com/daniyalnawaz786",
-    accent: "from-emerald-500 to-brand-500",
-  },
-  {
-    title: "AI Resume Skill Gap Analyzer",
-    subtitle: "NLP · Automated Reporting",
-    overview:
-      "An NLP-powered resume analysis system that identifies skill gaps against target job roles, producing structured reports through a fully automated end-to-end workflow.",
-    features: [
-      "Skill-gap detection against target roles",
-      "End-to-end automated workflow",
-      "Structured reporting output",
-      "SQL database for analysis history",
-    ],
-    tech: ["Python", "NLP", "SQL", "Automation"],
-    github: "https://github.com/daniyalnawaz786",
-    accent: "from-amber-500 to-fuchsia-500",
-  },
-  {
     title: "Supermarket Recommendation & Forecasting System",
     subtitle: "Recommender Systems · Forecasting",
     overview:

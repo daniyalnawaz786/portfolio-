@@ -34,7 +34,7 @@ export function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
         className={cn(
-          "container flex items-center justify-between rounded-full px-4 py-2.5 transition-all duration-300 sm:px-6",
+          "container flex items-center justify-between rounded-2xl px-4 py-2.5 transition-all duration-300 sm:px-6",
           scrolled
             ? "glass-strong shadow-card"
             : "border border-transparent bg-transparent"
@@ -56,7 +56,7 @@ export function Navbar() {
             <li key={item.href}>
               <a
                 href={item.href}
-                className="rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-300 dark:hover:text-white"
+                className="rounded-lg px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-300 dark:hover:text-white"
               >
                 {item.label}
               </a>
@@ -75,7 +75,7 @@ export function Navbar() {
             aria-label="Toggle menu"
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="flex h-10 w-10 items-center justify-center rounded-full glass text-slate-700 dark:text-slate-200 lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-xl glass text-slate-700 dark:text-slate-200 lg:hidden"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -92,7 +92,7 @@ export function Navbar() {
             transition={{ duration: 0.25 }}
             className="container mt-3 lg:hidden"
           >
-            <div className="glass-strong flex flex-col gap-1 rounded-3xl p-3 shadow-card">
+            <div className="glass-strong flex flex-col gap-1 rounded-2xl p-3 shadow-card">
               {navItems.map((item) => (
                 <a
                   key={item.href}

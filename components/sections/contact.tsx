@@ -4,9 +4,11 @@ import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import {
   Github,
+  Instagram,
   Linkedin,
   Mail,
   MapPin,
+  Phone,
   Send,
   CheckCircle2,
   Loader2,
@@ -23,6 +25,12 @@ const channels = [
     icon: Mail,
   },
   {
+    label: "Phone",
+    value: siteConfig.phone,
+    href: siteConfig.phoneHref,
+    icon: Phone,
+  },
+  {
     label: "LinkedIn",
     value: "Connect with me",
     href: siteConfig.social.linkedin,
@@ -33,6 +41,12 @@ const channels = [
     value: "View my code",
     href: siteConfig.social.github,
     icon: Github,
+  },
+  {
+    label: "Instagram",
+    value: "@daniyalnawaz_97",
+    href: siteConfig.social.instagram,
+    icon: Instagram,
   },
 ];
 
@@ -96,7 +110,7 @@ export function Contact() {
 
   return (
     <Section id="contact">
-      <div className="relative overflow-hidden rounded-[2.5rem] glass-strong p-8 shadow-card sm:p-12">
+      <div className="relative overflow-hidden rounded-2xl glass-strong p-8 shadow-card sm:p-12">
         {/* Decorative glow */}
         <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-brand-500/20 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-accent-500/20 blur-3xl" />
@@ -154,7 +168,7 @@ export function Contact() {
               <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
-                className="flex h-full flex-col items-center justify-center rounded-3xl glass p-10 text-center"
+                className="flex h-full flex-col items-center justify-center rounded-2xl glass p-10 text-center"
               >
                 <span className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-500">
                   <CheckCircle2 className="h-8 w-8" />
@@ -181,7 +195,7 @@ export function Contact() {
             ) : (
               <form
                 onSubmit={handleSubmit}
-                className="rounded-3xl glass p-6 sm:p-8"
+                className="rounded-2xl glass p-6 sm:p-8"
               >
                 <div className="grid gap-5 sm:grid-cols-2">
                   <Field

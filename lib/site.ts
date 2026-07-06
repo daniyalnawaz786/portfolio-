@@ -11,6 +11,9 @@ export const siteConfig = {
     "AI & Machine Learning Engineer passionate about building intelligent, data-driven solutions — experienced in machine learning, deep learning, computer vision, NLP and MLOps, from model training to production deployment.",
   url: "https://portfolio-djuz.vercel.app",
   email: "daniyal.aistudio@gmail.com",
+  phone: "0314 8907736",
+  /** International format for tel: links (Pakistan +92). */
+  phoneHref: "tel:+923148907736",
   location: "Karachi, Pakistan · Open to Remote Worldwide",
   /** Resume PDF served from /public — used by the "Download Resume" buttons. */
   resumeUrl: "/resume.pdf",
@@ -22,6 +25,7 @@ export const siteConfig = {
   social: {
     github: "https://github.com/daniyalnawaz786",
     linkedin: "https://www.linkedin.com/in/daniyal-nawaz-360944308",
+    instagram: "https://www.instagram.com/daniyalnawaz_97/",
     email: "mailto:daniyal.aistudio@gmail.com",
   },
 } as const;

@@ -37,7 +37,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
   return (
     <Reveal>
-      <article className="group glass-strong overflow-hidden rounded-[2rem] shadow-card transition-shadow duration-300 hover:shadow-glow-sm">
+      <article className="group glass-strong overflow-hidden rounded-2xl shadow-card transition-shadow duration-300 hover:shadow-glow-sm">
         <div
           className={cn(
             "grid items-stretch lg:grid-cols-2",
@@ -53,7 +53,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           >
             <div
               className={cn(
-                "relative flex flex-col justify-between overflow-hidden rounded-[1.5rem] p-6",
+                "relative flex flex-col justify-between overflow-hidden rounded-xl p-6",
                 project.image
                   ? "aspect-[1366/648] bg-[#0b0e14]"
                   : cn("h-full min-h-[16rem] bg-gradient-to-br", project.accent)
@@ -148,7 +148,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               {project.tech.map((t) => (
                 <span
                   key={t}
-                  className="rounded-full border border-slate-200 bg-white/60 px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
+                  className="rounded-md border border-slate-200 bg-white/60 px-3 py-1 font-mono text-xs font-medium text-slate-700 dark:border-brand-300/15 dark:bg-brand-400/[0.06] dark:text-slate-300"
                 >
                   {t}
                 </span>

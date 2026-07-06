@@ -23,7 +23,7 @@ export function Experience() {
       <div className="mx-auto mt-14 max-w-3xl space-y-8">
         {experience.map((job) => (
           <Reveal key={`${job.role}-${job.company}`}>
-            <article className="glass-strong rounded-[2rem] p-7 shadow-card sm:p-9">
+            <article className="glass-strong rounded-2xl p-7 shadow-card sm:p-9">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-300">
@@ -38,7 +38,7 @@ export function Experience() {
                     </p>
                   </div>
                 </div>
-                <span className="rounded-full border border-slate-200 bg-white/60 px-3 py-1 text-xs font-semibold text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-slate-300">
+                <span className="rounded-md border border-slate-200 bg-white/60 px-3 py-1 font-mono text-xs font-semibold text-slate-600 dark:border-brand-300/15 dark:bg-brand-400/[0.06] dark:text-slate-300">
                   {job.period}
                 </span>
               </div>
@@ -60,7 +60,7 @@ export function Experience() {
 
         {/* Career focus */}
         <Reveal delay={0.1}>
-          <div className="glass rounded-[2rem] p-7 sm:p-9">
+          <div className="glass rounded-2xl p-7 sm:p-9">
             <div className="flex items-center gap-3">
               <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-500/10 text-accent-600 dark:text-accent-400">
                 <Compass className="h-5 w-5" />
@@ -86,7 +86,7 @@ export function Experience() {
                     hidden: { opacity: 0, scale: 0.85 },
                     show: { opacity: 1, scale: 1 },
                   }}
-                  className="rounded-full border border-slate-200 bg-white/60 px-4 py-1.5 text-xs font-semibold text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
+                  className="rounded-md border border-slate-200 bg-white/60 px-4 py-1.5 font-mono text-xs font-semibold text-slate-700 dark:border-brand-300/15 dark:bg-brand-400/[0.06] dark:text-slate-300"
                 >
                   {focus}
                 </motion.li>
